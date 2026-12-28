@@ -6,3 +6,19 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Variables d'environnement (mots de passe, tokens, URLs privées)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
