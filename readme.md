@@ -1,4 +1,4 @@
-# Apprendre Playwright : entraînement pour débutante
+# Apprendre Playwright
 
 Dec 28, 2026 · @tounette
 
@@ -22,7 +22,7 @@ Pour chaque exercice, cherche au moins 10 minutes avant d’ouvrir le corrigé. 
 ## Installation
 
 1. Installe [Node.js](https://nodejs.org) en version LTS et [VS Code](https://code.visualstudio.com). La [documentation de Playwright](https://playwright.dev/docs/intro) demande Node.js 22, 24 ou 26.
-2. Crée un dossier vide `apprendre-playwright`, ouvre-le dans VS Code, puis ouvre un terminal (menu Terminal > Nouveau terminal).
+2. Crée un dossier vide `learn-playwright`, ouvre-le dans VS Code, puis ouvre un terminal (menu Terminal > Nouveau terminal).
 3. Lance la commande ci-dessous. Garde TypeScript et le dossier `tests`, réponds non à GitHub Actions et oui à l’installation des navigateurs.
 4. Lance les tests d’exemple.
 
